@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Geoffrey &amp; Khitran Law Associates — Premier Legal Services Since 1959</title>
+  <meta name="description"
+    content="Geoffrey &amp; Khitran Law Associates — Over six decades of legal excellence in public interest litigation, corporate law, and human rights advocacy. Founded 1959, Lahore, Pakistan." />
+  <meta name="keywords"
+    content="law firm Lahore, Pakistan lawyer, public interest litigation, corporate law Pakistan, human rights advocacy, Geoffrey Khitran" />
+  <meta property="og:title" content="Geoffrey &amp; Khitran Law Associates" />
+  <meta property="og:description" content="Premier law firm in Lahore, Pakistan. Six decades of legal excellence." />
+  <meta property="og:type" content="website" />
+  <!-- Favicons -->
+  <link rel="icon" type="image/png" href="images/logo.png" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,400&display=swap"
+    rel="stylesheet" />
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+
+<body>
+
+  <!-- ════════════════════════════════════════
+  ANNOUNCEMENT BAR
+════════════════════════════════════════ -->
+  <div id="announcement-bar"
+    style="background:var(--gold);padding:0.6rem 0;text-align:center;font-size:0.78rem;font-weight:500;color:var(--navy);letter-spacing:0.5px;position:relative;z-index:1001;">
+    📞 Consultations Available — Contact us today for a confidential legal assessment: <a href="tel:+923124555521"
+      style="font-weight:700;color:var(--navy);text-decoration:underline;">+92 312 455 5521</a>
+    <button id="ann-close"
+      style="position:absolute;right:1rem;top:50%;transform:translateY(-50%);background:none;border:none;cursor:pointer;color:var(--navy);font-size:1rem;line-height:1;">✕</button>
+  </div>
+
+  <!-- ════════════════════════════════════════
+  NAVBAR
+════════════════════════════════════════ -->
+  <nav id="navbar" class="transparent">
+    <div class="container">
+      <div class="nav-inner">
+        <!-- Logo -->
+        <a href="index.html" class="nav-logo">
+          <img src="images/logo.png" alt="Geoffrey & Khitran Law Associates" />
+          <div class="nav-logo-text">
+            <span class="firm-name">Geoffrey &amp; Khitran</span>
+            <span class="firm-tagline">Law Associates · Est. 1959</span>
+          </div>
+        </a>
+
+        <!-- Desktop Menu -->
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li>
+            <a href="about.html" class="nav-link has-dropdown">
+              About <i class="fa fa-chevron-down" style="font-size:0.55rem;margin-left:4px;"></i>
+              <div class="nav-dropdown">
+                <a href="about.html#our-story">Our Story</a>
+                <a href="about.html#founder">The Founder</a>
+                <a href="about.html#philosophy">Our Philosophy</a>
+                <a href="about.html#milestones">Milestones</a>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a href="practice-areas.html" class="nav-link has-dropdown">
+              Practice Areas <i class="fa fa-chevron-down" style="font-size:0.55rem;margin-left:4px;"></i>
+              <div class="nav-dropdown">
+                <a href="practice-areas.html#constitutional-litigation">Constitutional Litigation</a>
+                <a href="practice-areas.html#human-rights">Human Rights Law</a>
+                <a href="practice-areas.html#corporate-advisory">Corporate Advisory</a>
+                <a href="practice-areas.html#labour-employment">Labour & Employment</a>
+                <a href="practice-areas.html#education-ict">Education & ICT</a>
+                <a href="practice-areas.html#legislative-reform">Legislative Reform</a>
+              </div>
+            </a>
+          </li>
+          <li><a href="human-rights.html" class="nav-link">Human Rights</a></li>
+          <li><a href="team.html" class="nav-link">Our Team</a></li>
+          <li><a href="publications.html" class="nav-link">Publications</a></li>
+          <li><a href="news.html" class="nav-link">News</a></li>
+        </ul>
+
+        <!-- CTA -->
+        <div class="nav-cta">
+          <a href="contact.html" class="btn btn-gold btn-pulse btn-shimmer">
+            <i class="fa fa-balance-scale"></i> Consult Now
+          </a>
+        </div>
+
+        <!-- Hamburger -->
+        <button class="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="mobile-nav">
+    <button class="mobile-nav-close" aria-label="Close menu">✕</button>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="practice-areas.html">Practice Areas</a>
+    <a href="human-rights.html">Human Rights</a>
+    <a href="team.html">Our Team</a>
+    <a href="publications.html">Publications</a>
+    <a href="news.html">News</a>
+    <a href="contact.html" style="color:var(--gold);font-weight:700;">Consult Now</a>
+  </div>
+
+  <main>
+
+    <!-- ════════════════════════════════════════
+  HERO SECTION
+════════════════════════════════════════ -->
+    <section id="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-pattern"></div>
+
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span>Established 1959 — Lahore, Pakistan</span>
+          </div>
+          <h1 class="hero-title">
+            Over Six Decades of<br />
+            <em>Legal Excellence</em>
+          </h1>
+          <p class="hero-subtitle">Integrity · Advocacy · Strategic Solutions</p>
+          <p class="hero-desc">
+            Geoffrey &amp; Khitran Law Associates stands as one of Pakistan's most distinguished legal practices —
+            combining a steadfast commitment to public interest with sophisticated legal counsel for individuals,
+            corporations, and institutions.
+          </p>
+          <div class="hero-actions">
+            <a href="practice-areas.html" class="btn btn-gold">
+              <i class="fa fa-briefcase"></i> Our Practice Areas
+            </a>
+            <a href="contact.html" class="btn btn-outline-white">
+              <i class="fa fa-phone"></i> Schedule Consultation
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats Strip -->
+      <div class="hero-stats">
+        <div class="container">
+          <div class="hero-stats-inner">
+            <div class="hero-stat">
+              <span class="stat-num" data-count="65" data-suffix="+">0+</span>
+              <span class="stat-label">Years of Excellence</span>
+            </div>
+            <div class="hero-stat">
+              <span class="stat-num" data-count="5000" data-suffix="+">0+</span>
+              <span class="stat-label">Cases Resolved</span>
+            </div>
+            <div class="hero-stat">
+              <span class="stat-num" data-count="8" data-suffix="">0</span>
+              <span class="stat-label">Practice Areas</span>
+            </div>
+            <div class="hero-stat">
+              <span class="stat-num" data-count="98" data-suffix="%">0%</span>
+              <span class="stat-label">Client Satisfaction</span>
+            </div>
+            <div class="hero-stat">
+              <span class="stat-num" data-count="500" data-suffix="+">0+</span>
+              <span class="stat-label">Corporate Clients</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-scroll-indicator">
+        <div class="scroll-line"></div>
+        <span>Scroll</span>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════
+  ABOUT SECTION
+════════════════════════════════════════ -->
+    <section id="about" style="padding: 110px 0;">
+      <div class="container">
+        <div class="about-grid">
+          <!-- Image -->
+          <div class="about-img-wrapper reveal reveal-left">
+            <img src="images/initiative_2.jpg"
+              alt="GKLA Initiative — Professional Legal Training & Community Engagement" class="about-img-main" />
+            <div class="about-img-badge">
+              <span class="badge-num">1959</span>
+              <span class="badge-text">Year Founded</span>
+            </div>
+          </div>
+
+          <!-- Content -->
+          <div class="about-content reveal reveal-right">
+            <span class="section-label">About the Firm</span>
+            <h2>A Legacy Built on<br /><span class="text-gold">Principle &amp; Purpose</span></h2>
+            <div class="gold-divider"></div>
+            <p class="about-lead">"Founded in a spirit of justice, guided by integrity, and driven by results that truly
+              matter to our clients."</p>
+            <p>
+              For over six decades, Geoffrey &amp; Khitran Law Associates has served as an unwavering pillar of legal
+              excellence in Pakistan. Founded in 1959 by the visionary Barrister Jawaid Iqbal Jafree, our firm has
+              earned a distinguished reputation through an unyielding commitment to public interest litigation,
+              strategic corporate advisory, and principled advocacy.
+            </p>
+            <br />
+            <p>
+              Our legal practice spans the full spectrum of law — from defending fundamental constitutional rights
+              before the Supreme Court of Pakistan, to providing sophisticated transactional counsel for multinational
+              corporations. Each case we take defines our commitment: to deliver exceptional legal representation with
+              integrity.
+            </p>
+
+            <div class="about-features">
+              <div class="about-feature">
+                <div class="feature-icon">⚖️</div>
+                <div class="feature-text"><strong>Public Interest Litigation</strong><br />Pioneering constitutional
+                  advocacy</div>
+              </div>
+              <div class="about-feature">
+                <div class="feature-icon">🏢</div>
+                <div class="feature-text"><strong>Corporate Advisory</strong><br />Strategic legal counsel for business
+                </div>
+              </div>
+              <div class="about-feature">
+                <div class="feature-icon">🕊️</div>
+                <div class="feature-text"><strong>Human Rights</strong><br />Founding member of PIHR (1972)</div>
+              </div>
+              <div class="about-feature">
+                <div class="feature-icon">🌍</div>
+                <div class="feature-text"><strong>International Standards</strong><br />Global best practices in legal
+                  service</div>
+              </div>
+            </div>
+
+            <a href="about.html" class="btn btn-dark" style="margin-top:1.5rem;">
+              Discover Our Story <i class="fa fa-arrow-right" style="margin-left:0.5rem;"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════
+  WHAT SETS US APART — Credibility Bar
+════════════════════════════════════════ -->
+    <div style="background:var(--navy);padding:3rem 0;border-top:1px solid var(--border);">
+      <div class="container">
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);">
+          <div style="background:var(--navy-mid);padding:2rem;text-align:center;" class="reveal">
+            <i class="fa fa-university" style="color:var(--gold);font-size:2rem;margin-bottom:1rem;display:block;"></i>
+            <h4 style="color:var(--white);font-size:1rem;margin-bottom:0.5rem;">Supreme Court Advocacy</h4>
+            <p style="color:rgba(255,255,255,0.45);font-size:0.82rem;">Seasoned representation before Pakistan's highest
+              courts</p>
+          </div>
+          <div style="background:var(--navy-mid);padding:2rem;text-align:center;" class="reveal reveal-delay-1">
+            <i class="fa fa-handshake" style="color:var(--gold);font-size:2rem;margin-bottom:1rem;display:block;"></i>
+            <h4 style="color:var(--white);font-size:1rem;margin-bottom:0.5rem;">Client-First Approach</h4>
+            <p style="color:rgba(255,255,255,0.45);font-size:0.82rem;">Your interests are our paramount priority in
+              every matter</p>
+          </div>
+          <div style="background:var(--navy-mid);padding:2rem;text-align:center;" class="reveal reveal-delay-2">
+            <i class="fa fa-globe" style="color:var(--gold);font-size:2rem;margin-bottom:1rem;display:block;"></i>
+            <h4 style="color:var(--white);font-size:1rem;margin-bottom:0.5rem;">International Network</h4>
+            <p style="color:rgba(255,255,255,0.45);font-size:0.82rem;">Cross-border expertise with global legal
+              partnerships</p>
+          </div>
+          <div style="background:var(--navy-mid);padding:2rem;text-align:center;" class="reveal reveal-delay-3">
+            <i class="fa fa-shield-alt" style="color:var(--gold);font-size:2rem;margin-bottom:1rem;display:block;"></i>
+            <h4 style="color:var(--white);font-size:1rem;margin-bottom:0.5rem;">Ethical Practice</h4>
+            <p style="color:rgba(255,255,255,0.45);font-size:0.82rem;">Unwavering ethical standards in every engagement
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ════════════════════════════════════════
+  PRACTICE AREAS
+════════════════════════════════════════ -->
+    <section id="practice-areas" style="padding:110px 0;">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-label" style="padding-left:0;display:block;text-align:center;">&#x2014; Legal Expertise
+            &#x2014;</span>
+          <h2 style="color:var(--white);margin-top:1rem;">Our Practice Areas</h2>
+          <div class="gold-divider center"></div>
+          <p style="color:rgba(255,255,255,0.5);max-width:600px;margin:0 auto;">Comprehensive legal services spanning
+            every dimension of law — delivering expert representation across all practice areas.</p>
+        </div>
+
+        <div class="practice-grid stagger-reveal" style="margin-top:3rem;">
+          <div class="practice-card">
+            <span class="practice-icon">⚖️</span>
+            <h3>Constitutional &amp; Public Interest Litigation</h3>
+            <p>High-impact advocacy before the superior courts of Pakistan, challenging executive actions and defending
+              rights.</p>
+            <span class="learn-more">Explore Area →</span>
+          </div>
+          <div class="practice-card">
+            <span class="practice-icon">🕊️</span>
+            <h3>Human Rights &amp; International Law</h3>
+            <p>Cross-border human rights advisory and strategic legal interventions, drawing on international standards.
+            </p>
+            <span class="learn-more">Explore Area →</span>
+          </div>
+          <div class="practice-card">
+            <span class="practice-icon">🏢</span>
+            <h3>Corporate, Commercial &amp; Institutional Advisory</h3>
+            <p>Sophisticated legal counsel for firms and institutions navigating the regulatory and contractual
+              landscape.</p>
+            <span class="learn-more">Explore Area →</span>
+          </div>
+          <div class="practice-card">
+            <span class="practice-icon">🤝</span>
+            <h3>Labour, Employment &amp; Social Protection</h3>
+            <p>Advocacy for ILO-aligned standards and social protection frameworks for sustainable enterprises.</p>
+            <span class="learn-more">Explore Area →</span>
+          </div>
+          <div class="practice-card">
+            <span class="practice-icon">🎓</span>
+            <h3>Education, ICT &amp; Access to Information</h3>
+            <p>Advising on legal frameworks for digital learning and treating information as a fundamental human right.
+            </p>
+            <span class="learn-more">Explore Area →</span>
+          </div>
+          <div class="practice-card">
+            <span class="practice-icon">📜</span>
+            <h3>Legislative Drafting, Policy &amp; Reform</h3>
+            <p>Designing principled laws, policies, and accountability mechanisms for the public and private sectors.
+            </p>
+            <span class="learn-more">Explore Area →</span>
+          </div>
+        </div>
+
+        <div style="text-align:center;margin-top:1.5rem;" class="reveal">
+          <a href="practice-areas.html" class="btn btn-outline-white">
+            View All Practice Areas <i class="fa fa-arrow-right" style="margin-left:6px;"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════
+  HUMAN RIGHTS SECTION
+════════════════════════════════════════ -->
+    <section id="human-rights" style="padding:110px 0;">
+      <div class="container">
+        <div class="human-rights-grid">
+          <!-- Content -->
+          <div class="reveal reveal-left">
+            <span class="section-label">Human Rights &amp; Advocacy</span>
+            <h2>Defending Dignity.<br /><span class="text-gold">Advancing Justice.</span></h2>
+            <div class="gold-divider"></div>
+            <p>
+              Geoffrey &amp; Khitran Law Associates is closely affiliated with the Pakistan Institute of Human Rights
+              (PIHR), co-founded in 1972 by Barrister Jawaid Iqbal Jafree alongside a distinguished assembly of
+              international legal luminaries. Our firm's commitment to human rights is not merely professional — it is
+              foundational to who we are.
+            </p>
+            <br />
+            <p>
+              Through strategic litigation, policy innovation, legal education, and cross-border collaboration, we have
+              contributed to shaping Pakistan's human rights landscape and international jurisprudence over more than
+              five decades.
+            </p>
+
+            <div class="hr-achievements">
+              <div class="hr-achievement">
+                <div class="ach-icon">📜</div>
+                <div class="ach-text">
+                  <h4>Legislative Drafting &amp; Legal Reform</h4>
+                  <p>Contributing to landmark legislation protecting fundamental rights across Pakistan</p>
+                </div>
+              </div>
+              <div class="hr-achievement">
+                <div class="ach-icon">🏛️</div>
+                <div class="ach-text">
+                  <h4>Advancing Judicial Review Doctrine</h4>
+                  <p>Pioneering principles of judicial accountability and constitutional supremacy</p>
+                </div>
+              </div>
+              <div class="hr-achievement">
+                <div class="ach-icon">🌐</div>
+                <div class="ach-text">
+                  <h4>International Treaty Engagement</h4>
+                  <p>Active participation in UN treaty bodies and global human rights mechanisms</p>
+                </div>
+              </div>
+              <div class="hr-achievement">
+                <div class="ach-icon">⚡</div>
+                <div class="ach-text">
+                  <h4>Anti-Corruption &amp; Accountability</h4>
+                  <p>Creating robust frameworks for transparency and institutional accountability</p>
+                </div>
+              </div>
+            </div>
+
+            <a href="human-rights.html" class="btn btn-dark" style="margin-top:2rem;">
+              Our Human Rights Work <i class="fa fa-arrow-right" style="margin-left:6px;"></i>
+            </a>
+          </div>
+
+          <!-- Visual -->
+          <div class="hr-visual reveal reveal-right" style="position:relative;">
+            <div
+              style="background:var(--navy);border-radius:4px;overflow:hidden;box-shadow:var(--shadow-lg);aspect-ratio:4/5;display:flex;flex-direction:column;justify-content:flex-end;position:relative;">
+              <!-- Background pattern -->
+              <div
+                style="position:absolute;inset:0;background-image:url('images/initiative_3.jpg');background-size:cover;background-position:center;opacity:0.4;">
+              </div>
+
+              <!-- Scales graphic -->
+              <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-55%);text-align:center;">
+                <div style="font-size:7rem;opacity:0.15;line-height:1;">⚖️</div>
+              </div>
+
+              <!-- Quote -->
+              <div style="position:relative;z-index:2;padding:2.5rem;border-top:1px solid var(--border);">
+                <p
+                  style="font-family:var(--font-italic);font-size:1.3rem;color:var(--white);font-style:italic;line-height:1.7;margin-bottom:1.2rem;">
+                  "Justice is not a privilege — it is the birthright of every human being."
+                </p>
+                <div style="display:flex;align-items:center;gap:0.8rem;">
+                  <div style="width:40px;height:2px;background:var(--gold);"></div>
+                  <span style="color:var(--gold-light);font-size:0.8rem;letter-spacing:1px;">Barrister Jawaid Iqbal
+                    Jafree</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="pihr-badge">
+              <div class="pihr-year">PIHR</div>
+              <span class="pihr-label">Est. 1972<br />Human Rights</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════
+  TEAM SECTION
+════════════════════════════════════════ -->
+    <section id="team" style="padding:110px 0;">
+      <div class="container">
+        <div class="section-header text-center reveal" style="margin-bottom:4rem;">
+          <span class="section-label" style="padding-left:0;text-align:center;display:block;">&#x2014; Legal Minds
+            &#x2014;</span>
+          <h2 style="color:var(--white);margin-top:1rem;">Meet Our Legal Team</h2>
+          <div class="gold-divider center"></div>
+          <p style="color:rgba(255,255,255,0.5);max-width:580px;margin:0 auto;">A distinguished assembly of legal
+            professionals united by a shared commitment to excellence, integrity, and client success.</p>
+        </div>
+
+        <div class="team-grid stagger-reveal">
+          <!-- Team Member 1 -->
+          <div class="team-card">
+            <div class="team-info">
+              <h3>Barrister Jawaid Iqbal Jafree</h3>
+              <div class="role">Founding Partner · Senior Counsel</div>
+              <div class="specialization">Public Interest Litigation · Constitutional Law · Human Rights</div>
+            </div>
+          </div>
+
+          <!-- Team Member 2 -->
+          <div class="team-card">
+            <div class="team-info">
+              <h3>Prof. Syed Hussain Haider</h3>
+              <div class="role">Senior Partner · Legal Counsel</div>
+              <div class="specialization">Corporate Law · Commercial Disputes · Regulatory Affairs</div>
+            </div>
+          </div>
+
+          <!-- Team Member 3 -->
+          <div class="team-card">
+            <div class="team-info">
+              <h3>Advocate Kalsoom Rafique</h3>
+              <div class="role">Partner · Human Rights &amp; Civil Law</div>
+              <div class="specialization">Human Rights · Civil Litigation · Women's Rights</div>
+            </div>
+          </div>
+        </div>
+
+        <div style="text-align:center;margin-top:3rem;" class="reveal">
+          <a href="team.html" class="btn btn-outline-white">
+            View Full Team <i class="fa fa-users" style="margin-left:6px;"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════
+  TESTIMONIALS
+════════════════════════════════════════ -->
+    <section id="testimonials" style="padding:110px 0;">
+      <div class="container">
+        <div class="section-header text-center reveal" style="margin-bottom:4rem;">
+          <span class="section-label" style="padding-left:0;text-align:center;display:block;">&#x2014; Client Voices
+            &#x2014;</span>
+          <h2 style="margin-top:1rem;">What Our Clients Say</h2>
+          <div class="gold-divider center"></div>
+        </div>
+
+        <div class="testimonials-slider stagger-reveal">
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <blockquote>"Geoffrey &amp; Khitran navigated our complex corporate restructuring with exceptional skill and
+              strategic insight. Their team's depth of knowledge and dedication to our interests exceeded all
+              expectations. A truly world-class legal practice."</blockquote>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">AK</div>
+              <div>
+                <div class="testimonial-name">Ahmed Khalil</div>
+                <div class="testimonial-title">CEO, Khalil Group Holdings · Karachi</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <blockquote>"When our company faced a significant regulatory dispute, GKLS's expertise in Pakistani law and
+              international standards proved invaluable. They achieved a resolution that protected our business and our
+              reputation. Highly recommended."</blockquote>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">SM</div>
+              <div>
+                <div class="testimonial-name">Sarah Mahmood</div>
+                <div class="testimonial-title">Managing Director, Atlas Pharmaceuticals</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <blockquote>"The firm's commitment to public interest litigation is unparalleled. They took our case when
+              others wouldn't, and through their relentless advocacy, we secured a landmark judgment that has benefited
+              thousands of citizens across Pakistan."</blockquote>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">RH</div>
+              <div>
+                <div class="testimonial-name">Dr. Raza Hussain</div>
+                <div class="testimonial-title">Director, Citizens Rights Foundation</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════
+  PUBLICATIONS & LEGAL INSIGHTS
+════════════════════════════════════════ -->
+    <section id="publications" style="padding:110px 0;">
+      <div class="container">
+        <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:3rem;" class="reveal">
+          <div>
+            <span class="section-label">Legal Insights</span>
+            <h2 style="margin-top:0.5rem;">Publications &amp; Perspectives</h2>
+            <div class="gold-divider"></div>
+          </div>
+          <a href="publications.html" class="btn btn-outline-gold" style="flex-shrink:0;">View All</a>
+        </div>
+
+        <div class="publications-grid stagger-reveal">
+          <div class="pub-card">
+            <div class="pub-card-img" style="background:url('images/pub_thumb_1.png') center/cover;">
+              <span class="pub-category">Research & Policy</span>
+            </div>
+            <div class="pub-card-body">
+              <div class="pub-meta"><span>May 2025</span><span class="dot">•</span><span>PDF Report</span></div>
+              <h3>Role of Sports in Preventing Violent Extremism (PVE)</h3>
+              <p>Exploring the power of sports in preventing violent extremism through collaborative human rights
+                frameworks.</p>
+            </div>
+          </div>
+          <div class="pub-card">
+            <div class="pub-card-img" style="background:url('images/pub_thumb_2.png') center/cover;">
+              <span class="pub-category">Strategic Analysis</span>
+            </div>
+            <div class="pub-card-body">
+              <div class="pub-meta"><span>May 2025</span><span class="dot">•</span><span>Policy Framework</span></div>
+              <h3>Leveraging Sports for Preventing & Countering Violent Extremism</h3>
+              <p>A strategic framework for utilizing athletic initiatives as a catalyst for countering violent
+                extremism.</p>
+            </div>
+          </div>
+          <div class="pub-card">
+            <div class="pub-card-img" style="background:url('images/pub_thumb_3.png') center/cover;">
+              <span class="pub-category">Training & Capacity</span>
+            </div>
+            <div class="pub-card-body">
+              <div class="pub-meta"><span>May 2025</span><span class="dot">•</span><span>Booklet</span></div>
+              <h3>Ethics Ambassadors Training Program Booklet</h3>
+              <p>Comprehensive training materials for ethics, leadership, and human rights advocacy in professional
+                settings.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════
+  CONTACT BAR
+════════════════════════════════════════ -->
+    <section id="contact-bar">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="reveal reveal-left">
+            <span class="section-label">Get In Touch</span>
+            <h2 style="color:var(--navy);">Request a Confidential Consultation</h2>
+            <div class="gold-divider"></div>
+            <p>Whether you're facing a complex legal challenge or seeking preventive counsel, our team is ready to
+              provide expert guidance. Every matter is handled with the utmost discretion and professionalism.</p>
+
+            <div class="contact-details">
+              <div class="contact-item">
+                <div class="ci-icon"><i class="fa fa-map-marker-alt"></i></div>
+                <div class="ci-content">
+                  <h4>Office Address</h4>
+                  <p>11 Omer Plaza, Geoffrey Square<br />One Mozang Road, Lahore, Pakistan</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="ci-icon"><i class="fa fa-phone"></i></div>
+                <div class="ci-content">
+                  <h4>Telephone</h4>
+                  <p><a href="tel:+923124555521">+92 312 455 5521</a></p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="ci-icon"><i class="fa fa-envelope"></i></div>
+                <div class="ci-content">
+                  <h4>Email</h4>
+                  <p><a href="mailto:info@gkla.com.pk">info@gkla.com.pk</a></p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="ci-icon"><i class="fa fa-clock"></i></div>
+                <div class="ci-content">
+                  <h4>Office Hours</h4>
+                  <p>Monday–Saturday: 9:00 AM – 6:00 PM</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form-wrap reveal reveal-right">
+            <h3>Send Us a Message</h3>
+            <p class="form-sub">We respond to all inquiries within 24 hours.</p>
+
+            <form id="contactForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="firstName">First Name *</label>
+                  <input type="text" id="firstName" name="firstName" class="form-control" placeholder="Your first name"
+                    required />
+                </div>
+                <div class="form-group">
+                  <label for="lastName">Last Name *</label>
+                  <input type="text" id="lastName" name="lastName" class="form-control" placeholder="Your last name"
+                    required />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="email">Email Address *</label>
+                  <input type="email" id="email" name="email" class="form-control" placeholder="your@email.com"
+                    required />
+                </div>
+                <div class="form-group">
+                  <label for="phone">Phone Number</label>
+                  <input type="tel" id="phone" name="phone" class="form-control" placeholder="+92 300 0000000" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="practiceArea">Area of Legal Matter *</label>
+                <select id="practiceArea" name="practiceArea" class="form-control" required>
+                  <option value="">— Select Practice Area —</option>
+                  <option>Public Interest Litigation</option>
+                  <option>Corporate &amp; Commercial Law</option>
+                  <option>Constitutional Law</option>
+                  <option>Human Rights</option>
+                  <option>Commercial Disputes</option>
+                  <option>Family &amp; Personal Law</option>
+                  <option>Criminal Defense</option>
+                  <option>Regulatory &amp; Compliance</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message">Brief Description of Matter *</label>
+                <textarea id="message" name="message" class="form-control"
+                  placeholder="Please briefly describe your legal matter (all information is kept strictly confidential)..."
+                  rows="5" required></textarea>
+              </div>
+              <div class="form-group" style="display:flex;align-items:flex-start;gap:0.75rem;">
+                <input type="checkbox" id="consent" name="consent" style="margin-top:4px;accent-color:var(--gold);"
+                  required />
+                <label for="consent"
+                  style="font-size:0.78rem;color:var(--text-light);text-transform:none;letter-spacing:0;cursor:pointer;">
+                  I consent to Geoffrey &amp; Khitran Law Associates processing my data for the purpose of responding to
+                  this enquiry. All communications are strictly confidential.
+                </label>
+              </div>
+              <button type="submit" class="btn btn-gold" style="width:100%;justify-content:center;padding:1.1rem;">
+                <i class="fa fa-paper-plane"></i> Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ════════════════════════════════════════
+  FOOTER
+════════════════════════════════════════ -->
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <img src="images/logo.png" alt="GKLA Logo" />
+            <div class="logo-text">
+              <div class="firm-name">Geoffrey &amp; Khitran</div>
+              <div class="firm-tagline">Law Associates · Est. 1959</div>
+            </div>
+          </div>
+          <p>A premier law firm based in Lahore, Pakistan, with over six decades of experience delivering exceptional
+            legal services across all major practice areas.</p>
+          <div class="footer-social">
+            <a href="https://www.linkedin.com/company/geoffrey-khitran-law-associates/" target="_blank"
+              aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="mailto:info@gkla.com.pk" aria-label="Email"><i class="fa fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Practice Areas</h4>
+          <ul>
+            <li><a href="practice-areas.html">Public Interest Litigation</a></li>
+            <li><a href="practice-areas.html">Corporate &amp; Commercial</a></li>
+            <li><a href="practice-areas.html">Constitutional Law</a></li>
+            <li><a href="practice-areas.html">Human Rights</a></li>
+            <li><a href="practice-areas.html">Commercial Disputes</a></li>
+            <li><a href="practice-areas.html">Family Law</a></li>
+            <li><a href="practice-areas.html">Criminal Defense</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>The Firm</h4>
+          <ul>
+            <li><a href="about.html">About GKLA</a></li>
+            <li><a href="about.html#founder">The Founder</a></li>
+            <li><a href="about.html#philosophy">Our Philosophy</a></li>
+            <li><a href="human-rights.html">Human Rights Work</a></li>
+            <li><a href="team.html">Our Legal Team</a></li>
+            <li><a href="publications.html">Publications</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li>
+              <a href="https://maps.google.com/?q=11+Omer+Plaza+Lahore+Pakistan" target="_blank" rel="noopener">
+                11 Omer Plaza, Geoffrey Square, Lahore
+              </a>
+            </li>
+            <li><a href="tel:+923124555521">+92 312 455 5521</a></li>
+            <li><a href="mailto:info@gkla.com.pk">info@gkla.com.pk</a></li>
+            <li><a href="contact.html">Contact Form</a></li>
+            <li><a href="contact.html">Directions</a></li>
+          </ul>
+          <div
+            style="margin-top:1.5rem;padding:1rem;background:rgba(184,146,42,0.1);border:1px solid var(--border);border-radius:3px;">
+            <div
+              style="color:var(--gold);font-size:0.7rem;letter-spacing:2px;text-transform:uppercase;font-weight:700;margin-bottom:0.4rem;">
+              Office Hours</div>
+            <div style="color:rgba(255,255,255,0.6);font-size:0.82rem;">Mon–Sat: 9:00 AM – 6:00 PM</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-bottom-inner">
+          <p>© 2026 Geoffrey &amp; Khitran Law Associates. All rights reserved.</p>
+          <a href="about.html">About</a>
+          <a href="practice-areas.html">Services</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="back-to-top" aria-label="Back to top"><i class="fa fa-chevron-up"></i></button>
+
+  <!-- Cookie Banner -->
+  <div class="cookie-banner">
+    <p>We use cookies to enhance your experience and analyse site traffic. By continuing to browse, you agree to our use
+      of cookies.</p>
+    <div class="cookie-actions">
+      <button id="cookie-accept" class="btn btn-gold" style="padding:0.55rem 1.2rem;font-size:0.75rem;">Accept</button>
+      <button id="cookie-decline" class="btn btn-outline-white"
+        style="padding:0.55rem 1.2rem;font-size:0.75rem;color:rgba(255,255,255,0.6);">Decline</button>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+
+</html>
